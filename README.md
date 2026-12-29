@@ -14,7 +14,7 @@
 
 - 🎓 BCA Graduate, Tiruppur Kumaran College for Women — 8.3 CGPA
 - 💻 Learning frontend development — HTML, CSS, JavaScript
-- 📚 I actively learn and practice on platforms like Frontend Mentor, freeCodeCamp, and Exercism
+- 📚 I actively learn and practice on platforms like LeetCode, Frontend Mentor, freeCodeCamp, and Exercism
 - 🎯 Open to Junior Frontend Developer roles
 - ☕ My hobbies include coding, watching anime, and sketching
 
